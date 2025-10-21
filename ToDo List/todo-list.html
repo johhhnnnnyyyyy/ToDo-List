@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>To-Do List</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=delete" /><!--material icons-->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"><!--font-family-->
+    <link rel="stylesheet" href="todo-list.css" />
+    
+  </head>
+
+  <body>
+    
+    <div class="header">
+      <div class="header-container">
+        <h1>tasks.todo</h1>
+      </div>
+      <p class="header-description">Stay organized and get things done</p>
+    </div>
+    
+    <div class="task-container">
+
+      <h2>My Tasks</h2>
+
+        <div class="tasks-box">
+          <input type="text"  class="new-task" onkeydown="enterKey(event)" placeholder="Add a new todo.." />
+
+          <button class="add-task" onclick="addTask()">+ Add</button>
+        </div>
+
+      <div class="task-stats">
+
+          <div class="filter-button">
+            <button class="all" onclick="showAllTasks()">All</button>
+            <button class="active" onclick="showActiveTasks()">Active</button>
+            <button class="completed" onclick="showCompletedTasks()">Completed</button>
+          </div>
+            <p class="task-list">
+                
+            </p>
+      
+          </div>
+      </div>
+    
+    <script src="todo-list.js"></script>
+  </body>
+</html>
